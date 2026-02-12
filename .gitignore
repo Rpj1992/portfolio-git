@@ -1,0 +1,5 @@
+##Evitar archivos de vscode
+.vscode/*
+
+##Evitar archivos de idea
+.idea/*
